@@ -1,2 +1,46 @@
+# Archivos de estado de cuenta (datos sensibles)
+*.txt
+
+# Archivos Excel generados
+*.xlsx
+*.xls
+
+# Archivos comprimidos
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+.env/
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos temporales del sistema
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
+
 # Frida specifications folder
 .frida-specs/**
